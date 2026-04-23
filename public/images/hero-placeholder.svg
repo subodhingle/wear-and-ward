@@ -1,0 +1,35 @@
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="1200" fill="#0f2f23"/>
+  
+  <!-- T-shirt outline -->
+  <g transform="translate(300, 200)">
+    <!-- Body -->
+    <path d="M 150 200 L 150 600 L 550 600 L 550 200 Z" 
+          fill="none" stroke="#d8c3a5" stroke-width="3" opacity="0.6"/>
+    
+    <!-- Sleeves -->
+    <path d="M 150 200 L 50 250 L 50 350 L 150 300 Z" 
+          fill="none" stroke="#d8c3a5" stroke-width="3" opacity="0.6"/>
+    <path d="M 550 200 L 650 250 L 650 350 L 550 300 Z" 
+          fill="none" stroke="#d8c3a5" stroke-width="3" opacity="0.6"/>
+    
+    <!-- Neckline -->
+    <ellipse cx="350" cy="200" rx="80" ry="40" 
+             fill="none" stroke="#d8c3a5" stroke-width="3" opacity="0.6"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="600" y="950" font-family="serif" font-size="32" fill="#d8c3a5" 
+        text-anchor="middle" opacity="0.8">
+    Wear &amp; Ward
+  </text>
+  <text x="600" y="1000" font-family="sans-serif" font-size="18" fill="#d8c3a5" 
+        text-anchor="middle" opacity="0.6">
+    3D Model Placeholder
+  </text>
+  <text x="600" y="1050" font-family="sans-serif" font-size="14" fill="#d8c3a5" 
+        text-anchor="middle" opacity="0.5">
+    Replace /public/models/hero-tshirt.glb with actual 3D model
+  </text>
+</svg>

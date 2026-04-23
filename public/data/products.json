@@ -1,0 +1,113 @@
+{
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Classic Oversized Tee",
+      "slug": "classic-oversized-tee",
+      "description": "The foundational piece of the Wear & Ward collection. Cut with a generous oversized silhouette designed for the Indian climate, this tee delivers effortless cool with a relaxed drop-shoulder fit. Crafted from our signature cotton-tencel blend for all-day breathability.",
+      "price": 1999,
+      "images": [
+        "/images/products/prod-001/sand-1.jpg",
+        "/images/products/prod-001/sand-2.jpg",
+        "/images/products/prod-001/moss-1.jpg",
+        "/images/products/prod-001/carbon-1.jpg"
+      ],
+      "model3d": "/models/prod-001.glb",
+      "colors": ["sand", "moss", "carbon"],
+      "sizes": ["S", "M", "L", "XL"],
+      "variants": [
+        { "sku": "P001-SAND-S",  "color": "sand",   "size": "S",  "stock": 10 },
+        { "sku": "P001-SAND-M",  "color": "sand",   "size": "M",  "stock": 10 },
+        { "sku": "P001-SAND-L",  "color": "sand",   "size": "L",  "stock": 10 },
+        { "sku": "P001-SAND-XL", "color": "sand",   "size": "XL", "stock": 0  },
+        { "sku": "P001-MOSS-S",  "color": "moss",   "size": "S",  "stock": 10 },
+        { "sku": "P001-MOSS-M",  "color": "moss",   "size": "M",  "stock": 10 },
+        { "sku": "P001-MOSS-L",  "color": "moss",   "size": "L",  "stock": 0  },
+        { "sku": "P001-MOSS-XL", "color": "moss",   "size": "XL", "stock": 10 },
+        { "sku": "P001-CARB-S",  "color": "carbon", "size": "S",  "stock": 10 },
+        { "sku": "P001-CARB-M",  "color": "carbon", "size": "M",  "stock": 10 },
+        { "sku": "P001-CARB-L",  "color": "carbon", "size": "L",  "stock": 10 },
+        { "sku": "P001-CARB-XL", "color": "carbon", "size": "XL", "stock": 10 }
+      ],
+      "features": [
+        "Cooling Comfort",
+        "Breathable",
+        "Moisture Wicking",
+        "Bio-washed Softness"
+      ]
+    },
+    {
+      "id": "prod-002",
+      "name": "Relaxed Fit Tee",
+      "slug": "relaxed-fit-tee",
+      "description": "A slightly more structured take on the oversized silhouette. The Relaxed Fit Tee offers a clean, minimal aesthetic with a slightly tapered body that sits comfortably without clinging. Available in earthy Sand and forest Moss — tones that speak to the brand's rooted philosophy.",
+      "price": 2299,
+      "images": [
+        "/images/products/prod-002/sand-1.jpg",
+        "/images/products/prod-002/sand-2.jpg",
+        "/images/products/prod-002/moss-1.jpg"
+      ],
+      "model3d": "/models/prod-002.glb",
+      "colors": ["sand", "moss"],
+      "sizes": ["S", "M", "L", "XL"],
+      "variants": [
+        { "sku": "P002-SAND-S",  "color": "sand", "size": "S",  "stock": 10 },
+        { "sku": "P002-SAND-M",  "color": "sand", "size": "M",  "stock": 10 },
+        { "sku": "P002-SAND-L",  "color": "sand", "size": "L",  "stock": 0  },
+        { "sku": "P002-SAND-XL", "color": "sand", "size": "XL", "stock": 10 },
+        { "sku": "P002-MOSS-S",  "color": "moss", "size": "S",  "stock": 10 },
+        { "sku": "P002-MOSS-M",  "color": "moss", "size": "M",  "stock": 10 },
+        { "sku": "P002-MOSS-L",  "color": "moss", "size": "L",  "stock": 10 },
+        { "sku": "P002-MOSS-XL", "color": "moss", "size": "XL", "stock": 0  }
+      ],
+      "features": [
+        "Cooling Comfort",
+        "Breathable",
+        "Moisture Wicking",
+        "Bio-washed Softness"
+      ]
+    },
+    {
+      "id": "prod-003",
+      "name": "Premium Drop-Shoulder Tee",
+      "slug": "premium-drop-shoulder-tee",
+      "description": "The pinnacle of the Wear & Ward lineup. The Premium Drop-Shoulder Tee features an exaggerated drop-shoulder construction and a longer hem for a fashion-forward silhouette. Available in deep Moss and urban Carbon — for those who wear their roots with intention.",
+      "price": 2799,
+      "images": [
+        "/images/products/prod-003/moss-1.jpg",
+        "/images/products/prod-003/moss-2.jpg",
+        "/images/products/prod-003/carbon-1.jpg"
+      ],
+      "model3d": "/models/prod-003.glb",
+      "colors": ["moss", "carbon"],
+      "sizes": ["S", "M", "L", "XL"],
+      "variants": [
+        { "sku": "P003-MOSS-S",  "color": "moss",   "size": "S",  "stock": 10 },
+        { "sku": "P003-MOSS-M",  "color": "moss",   "size": "M",  "stock": 10 },
+        { "sku": "P003-MOSS-L",  "color": "moss",   "size": "L",  "stock": 10 },
+        { "sku": "P003-MOSS-XL", "color": "moss",   "size": "XL", "stock": 0  },
+        { "sku": "P003-CARB-S",  "color": "carbon", "size": "S",  "stock": 0  },
+        { "sku": "P003-CARB-M",  "color": "carbon", "size": "M",  "stock": 10 },
+        { "sku": "P003-CARB-L",  "color": "carbon", "size": "L",  "stock": 10 },
+        { "sku": "P003-CARB-XL", "color": "carbon", "size": "XL", "stock": 10 }
+      ],
+      "features": [
+        "Cooling Comfort",
+        "Breathable",
+        "Moisture Wicking",
+        "Bio-washed Softness"
+      ]
+    }
+  ],
+  "colors": [
+    { "name": "Sand",   "slug": "sand",   "hex": "#d8c3a5" },
+    { "name": "Moss",   "slug": "moss",   "hex": "#4a6741" },
+    { "name": "Carbon", "slug": "carbon", "hex": "#2c2c2c" }
+  ],
+  "sizes": [
+    { "name": "S",  "measurements": { "chest": 96,  "length": 70, "shoulder": 43 } },
+    { "name": "M",  "measurements": { "chest": 104, "length": 72, "shoulder": 46 } },
+    { "name": "L",  "measurements": { "chest": 112, "length": 74, "shoulder": 49 } },
+    { "name": "XL", "measurements": { "chest": 120, "length": 76, "shoulder": 52 } }
+  ]
+}
